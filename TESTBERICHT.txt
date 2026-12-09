@@ -1,6 +1,4 @@
-Version 0.7.3
-24.900 generierte Aufgaben: Struktur, endliche Antworten, Auswahloptionen.
-726 Koeffizientenkombinationen: Anzahl reeller Nullstellen und Residuum durch Einsetzen.
-800 BFW-Aufgaben P01: kein Begriff Grad.
-13 Entdeckungsansichten im DOM-Stummel; Migration, Statistik, Sicherung und Prüfungstest simuliert.
-Kein echter Browser- oder iOS-Test. Keine unabhängige Vollprüfung sämtlicher Musterlösungen.
+26700 Aufgaben: Struktur, endliche Antworten, Auswahloptionen geprüft; Migration und Kompetenz-ID geprüft.
+Migration, Statistik, Import/Export, Lernweg und 10-Aufgaben-Test im DOM-Stummel bestanden.
+726 Koeffizientenkombinationen: Nullstellen durch Einsetzen geprüft; 800 BFW-Aufgaben ohne Grad; 13 Entdeckungsansichten im DOM-Stummel.
+Zusätzlich: JavaScript-Syntax geprüft. Strukturtests sind keine vollständige mathematische Prüfung aller Aufgaben. MathJax-Browserdarstellung, Service Worker und iOS 12 nicht praktisch getestet. Neue Module 14/15 besitzen zunächst Beobachtungsaufträge ohne interaktive Grafik. Alte Aufgabenfamilien außerhalb abc enthalten teilweise kurze Lösungen und Unicode-Formeln. Kein vollständiger didaktischer Abnahmetest.

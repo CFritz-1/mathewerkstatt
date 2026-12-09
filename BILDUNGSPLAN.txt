@@ -1,2 +1,9 @@
-Vorläufige didaktische Zuordnung, kein verifizierter Bildungsplanabgleich.
-BFW: einfache Sprache, notwendige Fachbegriffe, kein Grad in P01; abc-Formel nach Unterrichtsvorgabe. AVdual: reduzierter Lernweg. BK und WG: bisher gemeinsamer erweiterter Lernweg. Offizielle Pläne und konkrete BK-Varianten müssen noch abgeglichen werden. Schnittpunkte zweier Parabeln sind vorläufig auch in BFW verfügbar; verbindliche Zuordnung offen.
+BFW / zweijährige Berufsfachschule, Mathematik, Bildungsplan 25.07.2019. Zuordnung auf Basis der im Projekt zuvor ausgewerteten BPE 7; Originalquelle in dieser Runde nicht erneut abgerufen.
+https://www.bildungsplaene-bw.de/site/bildungsplan-rebrush2024/get/documents_E-1753099404/lsbw/Bildungsplaene-BERS/MediaCenter/bfs/2bfs_fsr/allgemein/2BFS-FSR_allgemein_Mathematik%20-%20Onlineversion.pdf
+7.1: p1,p2,p4,p5 (Normalparabel, Wertetabelle, Streckung, Spiegelung, Verschiebung)
+7.2: p3,p6,p7,p8,p9,p14 (Scheitelform, allgemeine Form, Achsen, Punktprobe, Gleichung)
+7.3: p10,p13 (Gerade/Parabel und Parabel/Parabel)
+7.4: p11 (Anwendungen)
+7.5: p15 (Vergleich nichtquadratischer Zusammenhänge, Einstieg)
+2.4: abc-Formel, in p9,p10,p13 wiederholt.
+Offen: eigenständige Zeichenaufgaben mit Eingabe und Prüfung, breitere Anwendungsaufgaben und weitere nichtquadratische Modelle, vollständige Überprüfung aller Operatoren und Pflichtinhalte am Original. Andere Bildungsgänge nicht neu abgeglichen.
