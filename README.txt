@@ -1,4 +1,2 @@
-MATHEWERKSTATT 0.1
-PC: ZIP entpacken, index.html doppelklicken. Offline-Installation benötigt HTTPS oder localhost.
-GitHub: öffentliches Repository mathewerkstatt erstellen, alle Dateien aus diesem Ordner (nicht den Ordner selbst) hochladen. Settings > Pages > Deploy from a branch > main > / (root) > Save. Angezeigte URL in Safari öffnen. Teilen > Zum Home-Bildschirm. App öffnen, erneut laden und in Profil Offline-Status prüfen; anschließend Flugmodus testen.
-Keine echten Schülerdaten für den Prototyp verwenden. iOS 12 kann lokale Daten löschen; Offline-Funktion und Speicherung müssen auf dem Gerät getestet werden. Kein Export/Import in Version 0.1. Bildungsplanzuordnung noch offen. Bei Updates CACHE in sw.js erhöhen.
+MatheWerkstatt 0.2 – Update
+Alle Dateien entpacken und im bestehenden GitHub-Repository im Hauptordner ersetzen. Commit changes. Dieselbe Internetadresse und denselben Home-Bildschirm-Eintrag verwenden. Online öffnen, ggf. zweimal schließen und neu öffnen. Version 0.2 auf Startseite prüfen. Danach Flugmodus testen. Keine Browserdaten löschen: der bisherige Speicher-Schlüssel mathewerkstatt-v1 und die IDs p1, p2, p3 bleiben erhalten. Neue Kompetenzen haben neue IDs. Alte bestandene Tests bleiben anerkannt. Keine Synchronisation zwischen Geräten. Bildungsplanabgleich und iOS-Praxistest stehen aus.
